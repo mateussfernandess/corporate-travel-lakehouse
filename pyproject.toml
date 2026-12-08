@@ -1,0 +1,17 @@
+[project]
+name = "corporate-travel-lakehouse"
+version = "0.1.0"
+description = "Lakehouse de viagens corporativas com dados 100% sintéticos"
+requires-python = ">=3.11"
+license = "MIT"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

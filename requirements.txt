@@ -1,0 +1,5 @@
+duckdb==2.0.1
+sqlglot==30.36.0
+fastapi==0.165.0
+uvicorn==0.55.0
+tzdata==2026.6

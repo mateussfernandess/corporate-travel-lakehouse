@@ -1,0 +1,20 @@
+services:
+  pipeline:
+    build: .
+    volumes:
+      - lakehouse:/app/data
+  api:
+    build: .
+    command: ["python", "-m", "uvicorn", "api.main:app", "--host", "0.0.0.0", "--port", "8000"]
+    environment:
+      # Valor padrão só para demonstração local.
+      API_KEY: ${API_KEY:-local-demo-only}
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - lakehouse:/app/data
+    depends_on:
+      pipeline:
+        condition: service_completed_successfully
+volumes:
+  lakehouse:
