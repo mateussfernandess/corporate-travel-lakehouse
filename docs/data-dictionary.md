@@ -1,4 +1,6 @@
-# Dicionário de dados
+# 📖 Dicionário de dados
+
+[⬅ voltar ao README](../README.md)
 
 Todos os dados são sintéticos.
 

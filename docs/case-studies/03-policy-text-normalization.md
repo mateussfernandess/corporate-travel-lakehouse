@@ -1,4 +1,6 @@
-# Estudo de caso: motivo de política em texto livre
+# ✍️ Estudo de caso: motivo de política em texto livre
+
+[⬅ voltar ao README](../../README.md)
 
 **Problema.** O motivo chega digitado em português ou inglês, com e sem acento. Não dá para
 agrupar.

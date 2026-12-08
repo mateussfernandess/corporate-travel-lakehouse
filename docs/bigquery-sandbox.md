@@ -1,4 +1,6 @@
-# Validação no BigQuery Sandbox
+# ☁️ Validação no BigQuery Sandbox
+
+[⬅ voltar ao README](../README.md)
 
 O mesmo SQL do modo local roda no BigQuery Sandbox (sem cartão e sem conta de faturamento).
 

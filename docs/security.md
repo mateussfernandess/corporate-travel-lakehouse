@@ -1,4 +1,6 @@
-# Segurança
+# 🔐 Segurança
+
+[⬅ voltar ao README](../README.md)
 
 - Dados 100% sintéticos; e-mails apenas em `*.example.com`.
 - Nenhum segredo no repositório. A API lê `API_KEY` do ambiente e fica fechada sem ela.

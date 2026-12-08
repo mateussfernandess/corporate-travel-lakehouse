@@ -1,4 +1,6 @@
-# Estudo de caso: multiplicação de linhas (fanout)
+# 🧨 Estudo de caso: multiplicação de linhas (fanout)
+
+[⬅ voltar ao README](../../README.md)
 
 **Problema.** Uma reserva tem vários itens. Juntar respostas de NPS direto aos itens repete cada
 resposta uma vez por item e distorce o indicador.

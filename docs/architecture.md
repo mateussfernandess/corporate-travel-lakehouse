@@ -1,4 +1,8 @@
-# Arquitetura e decisões
+# 🏗 Arquitetura e decisões
+
+[⬅ voltar ao README](../README.md)
+
+A pergunta que guiou o desenho: **como saber que um número está errado antes de quem consome?**
 
 ```mermaid
 flowchart LR
@@ -14,7 +18,7 @@ flowchart LR
   H --> A
 ```
 
-## Decisões
+## 🧠 Decisões
 
 1. **Uma fonte de SQL.** Tudo é escrito em dialeto BigQuery; o modo local traduz com `sqlglot`.
    Custo: construções novas precisam ser testadas nos dois motores.
@@ -26,9 +30,10 @@ flowchart LR
 6. **QA em SQL.** Cada check é um arquivo que devolve `violations` e `detail`, com severidade no
    cabeçalho. `error` bloqueia; `warn` informa.
 
-## Limitações conhecidas
+## 🚧 Limitações conhecidas
 
 - A origem é simulada por arquivos; não há cliente HTTP, retentativa nem paginação.
+- Resposta de NPS com nota fora de 0 a 10 é filtrada sem quarentena.
 - A marca d'água usa `ingested_at`; dados que cheguem com carimbo igual ou anterior ao último
   carregado são ignorados.
 - Os arquivos em `infra/terraform` são um esboço de referência e nunca foram aplicados.
