@@ -23,6 +23,8 @@
   <a href="#-a-solução">Solução</a> ·
   <a href="#-a-prova">Prova</a> ·
   <a href="#-rode-em-3-comandos">Rodar</a> ·
+
+  
   <a href="#-decisões-de-engenharia">Decisões</a> ·
   <a href="#-estudos-de-caso">Casos</a>
 </p>
@@ -30,6 +32,8 @@
 > 🇬🇧 **In short:** a medallion lakehouse for corporate travel with 13 SQL data quality checks and
 > deliberately injected failures. Runs locally on DuckDB, SQL written in BigQuery dialect and
 > validated on the BigQuery Sandbox. The company, the source system and every row are fictional.
+
+☁️ Versão cloud: [travel-lakehouse-gcp](https://github.com/mateussfernandess/travel-lakehouse-gcp) modela a mesma disciplina para BigQuery + Dataform no GCP. Este aqui roda local, sem conta em nuvem.
 
 ---
 
